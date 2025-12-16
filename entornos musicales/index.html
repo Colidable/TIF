@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Entornos Musicales 2D</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🎧 Entornos Musicales Virtuales 2D</h1>
+
+<div class="botones">
+    <button onclick="cambiarEntorno('rock')">🎸 ROCK</button>
+    <button onclick="cambiarEntorno('pop')">🎤 POP</button>
+    <button onclick="cambiarEntorno('rap')">🎧 RAP</button>
+</div>
+
+<div id="escenario">
+    <p id="mensaje">Selecciona un entorno musical</p>
+</div>
+
+<script src="entornos/EntornoBase.js"></script>
+<script src="entornos/Rock.js"></script>
+<script src="entornos/Pop.js"></script>
+<script src="entornos/Rap.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

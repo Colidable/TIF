@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #111;
+    color: white;
+}
+
+.botones {
+    margin: 20px;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#escenario {
+    width: 100%;
+    height: 50vh;          /* 👈 mitad de la pantalla */
+    margin-top: 30px;
+    border-top: 3px solid white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.6s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.rock {
+    background: linear-gradient(135deg, #3b0000, #000);
+}
+
+.rock .sprite {
+    background-image: url("assets/rock-sprite.png");
+    animation: spriteAnim 0.6s steps(3) infinite;
+}
+
+
+.pop {
+    background: linear-gradient(135deg, #ff8acb, #ffe6f2);
+}
+
+.pop .sprite {
+    background-image: url("assets/pop-sprite.png");
+    animation: spriteAnim 1s steps(3) infinite;
+}
+
+
+.rap {
+    background-color: purple;
+}
+
+.rap .sprite {
+    background-image: url("assets/rap-sprite.png");
+    animation: spriteAnim 0.8s steps(3) infinite;
+}
+
+.entorno-imgs {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.entorno-imgs img {
+    width: 80px;
+    height: auto;
+}
+
+/* animaciones */
+.rock .entorno-imgs img {
+    animation: shake 0.4s infinite;
+}
+
+.pop .entorno-imgs img {
+    animation: float 2s ease-in-out infinite;
+}
+
+.rap .entorno-imgs img {
+    animation: pulse 1.2s infinite;
+}
